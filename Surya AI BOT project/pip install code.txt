@@ -1,0 +1,3 @@
+python -m pip install -r requirements.txt
+python -m streamlit run chatbot3.py
+python -m streamlit run chatbot2.py
